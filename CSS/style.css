@@ -1,0 +1,42 @@
+@import url();
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+
+body{
+	font-family:lora;serif;
+	font-size:18px;
+}
+h1,h2,h3{
+	font-family: roboto; sans-serif;
+	font-weight: boild;
+}
+
+@media(max-width:950px) {
+	.container {
+		width:700px;
+	}
+}
+
+
+@media (max-width:720px) {
+	.container {
+		width:500px;
+	}
+}
+
+
+@media (max-width:540pix) {
+	.container {
+		width:300px;
+	}
+}
+
+
+a{
+	text-decoration: none;
+}
